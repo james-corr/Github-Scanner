@@ -1,203 +1,203 @@
-# GitHub Repo Scanner — 2026-11-24T00:30:02.330259+00:00
+# GitHub Repo Scanner — 2026-12-01T03:24:35.343544+00:00
 
 ## Signals
 - New this week: 25
 - New this month: 25
 - Movers tracked: 20
 - Breakouts tracked: 20
-- Biggest mover: morluto/rea (+11451.8/wk)
-- Biggest breakout: Tencent/LoopForge (154% growth)
+- Biggest mover: stablyai/orca (+12893.7/wk)
+- Biggest breakout: n8n-io/nod (74% growth)
 
 ## Movers
 ### Builder
-1. [morluto/rea](https://github.com/morluto/rea) — 475587★ (+11451.8/wk, 2.5% growth) | TypeScript | created 2026-04-14T00:51:32Z | last push 2026-11-24T00:30:00Z | topics: agent-skills, ai, android, claude-code, cli
-   Reverse engineer anything with agents, from app behavior down to native binaries.
-2. [stablyai/orca](https://github.com/stablyai/orca) — 134487★ (+7682.7/wk, 6.1% growth) | TypeScript | created 2026-03-17T03:28:57Z | last push 2026-11-24T00:29:42Z | topics: agent-ide, ai-agents, automation, bot, claude-code
+1. [stablyai/orca](https://github.com/stablyai/orca) — 147604★ (+12893.7/wk, 9.8% growth) | TypeScript | created 2026-03-17T03:28:57Z | last push 2026-12-01T03:24:36Z | topics: agent-ide, ai-agents, automation, bot, claude-code
    Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
-3. [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 30760★ (+5954.4/wk, 24.3% growth) | Dart | created 2026-10-25T08:09:52Z | last push 2026-11-24T00:29:06Z | topics: ai-agent, android, android-app, coding-agent, deepseek
-   dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
-4. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 207916★ (+5513.2/wk, 2.8% growth) | TypeScript | created 2024-04-15T21:02:29Z | last push 2026-11-24T00:06:37Z | topics: ai, ai-agents, ai-crawler, ai-scraping, ai-search
-   Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.
-5. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 197507★ (+5319.3/wk, 2.8% growth) | JavaScript | created 2026-06-12T00:52:37Z | last push 2026-11-22T02:31:58Z | topics: agent-skills, ai-agents, claude, claude-code, claude-code-plugin
+2. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) — 27130★ (+9250.8/wk, 53.1% growth) | Go | created 2026-10-08T21:14:39Z | last push 2026-12-01T03:08:31Z | topics: ai, ai-agents, artex, autonomous-agents, bug-bounty
+   ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+3. [morluto/rea](https://github.com/morluto/rea) — 484981★ (+9234.1/wk, 2.0% growth) | TypeScript | created 2026-04-14T00:51:32Z | last push 2026-12-01T03:23:21Z | topics: agent-skills, ai, android, claude-code, cli
+   Reverse engineer anything with agents, from app behavior down to native binaries.
+4. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 213856★ (+5838.9/wk, 2.9% growth) | TypeScript | created 2024-04-15T21:02:29Z | last push 2026-12-01T02:21:04Z | topics: ai, ai-agents, ai-crawler, ai-scraping, ai-search
+   Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+5. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 202353★ (+4763.5/wk, 2.5% growth) | JavaScript | created 2026-06-12T00:52:37Z | last push 2026-11-22T02:31:58Z | topics: agent-skills, ai-agents, claude, claude-code, claude-code-plugin
    Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-6. [affaan-m/ECC](https://github.com/affaan-m/ECC) — 309577★ (+4947.4/wk, 1.6% growth) | JavaScript | created 2026-01-18T00:51:51Z | last push 2026-11-23T04:55:48Z | topics: ai-agents, anthropic, claude, claude-code, developer-tools
-   The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-7. [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) — 120660★ (+3760.2/wk, 3.2% growth) | JavaScript | created 2026-02-19T21:44:05Z | last push 2026-11-22T20:10:07Z | topics: agent-skills, ai-agents, anti-slop, claude-code, codex
-   Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
-8. [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) — 286066★ (+3708.8/wk, 1.3% growth) | TypeScript | created 2026-08-13T11:56:32Z | last push 2026-11-22T11:00:05Z | topics: ai-agents, cordis, dsh, dsh-plugin
-   DeepSeek Harness: Everything is a Plugin.
-9. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — 88947★ (+3694.9/wk, 4.4% growth) | TypeScript | created 2026-03-10T01:51:06Z | last push 2026-11-24T00:27:13Z | topics: agent-skills, ai, ai-agents, ai-video, ai-video-editor
+6. [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 35436★ (+4596.4/wk, 15.2% growth) | Dart | created 2026-10-25T08:09:52Z | last push 2026-12-01T03:23:46Z | topics: ai-agent, android, android-app, coding-agent, deepseek
+   dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
+7. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — 93478★ (+4453.9/wk, 5.1% growth) | TypeScript | created 2026-03-10T01:51:06Z | last push 2026-12-01T03:22:07Z | topics: agent-skills, ai, ai-agents, ai-video, ai-video-editor
    Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
-10. [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) — 152536★ (+3490.2/wk, 2.4% growth) | Python | created 2026-04-03T15:49:07Z | last push 2026-11-23T19:14:02Z | topics: ai-agents, antigravity, ast, claude-code, code-analysis
-   Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.
+8. [affaan-m/ECC](https://github.com/affaan-m/ECC) — 313759★ (+4110.8/wk, 1.4% growth) | JavaScript | created 2026-01-18T00:51:51Z | last push 2026-11-30T04:56:54Z | topics: ai-agents, anthropic, claude, claude-code, developer-tools
+   The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+9. [yetone/magpie](https://github.com/yetone/magpie) — 43838★ (+3310.7/wk, 8.3% growth) | Go | created 2026-09-23T16:22:35Z | last push 2026-12-01T03:20:34Z | topics: ai-agents, chatgpt, claude, claude-code, codex
+   Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
+10. [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) — 289329★ (+3207.5/wk, 1.1% growth) | TypeScript | created 2026-08-13T11:56:32Z | last push 2026-11-28T12:36:09Z | topics: ai-agents, cordis, dsh, dsh-plugin
+   DeepSeek Harness: Everything is a Plugin.
 
 ### Business
-1. [stablyai/orca](https://github.com/stablyai/orca) — 134487★ (+7682.7/wk, 6.1% growth) | TypeScript | created 2026-03-17T03:28:57Z | last push 2026-11-24T00:29:42Z | topics: agent-ide, ai-agents, automation, bot, claude-code
+1. [stablyai/orca](https://github.com/stablyai/orca) — 147604★ (+12893.7/wk, 9.8% growth) | TypeScript | created 2026-03-17T03:28:57Z | last push 2026-12-01T03:24:36Z | topics: agent-ide, ai-agents, automation, bot, claude-code
    Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
-2. [Tencent/LoopForge](https://github.com/Tencent/LoopForge) — 5872★ (+3520.8/wk, 153.9% growth) | Go | created 2026-07-28T03:51:01Z | last push 2026-11-23T17:44:27Z | topics: agent-orchestration, agentic-workflow, ai-agents, ai-coding, claude-code
-   Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.
-3. [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) — 27182★ (+2971.8/wk, 12.4% growth) | TypeScript | created 2026-08-11T18:58:55Z | last push 2026-11-24T00:27:58Z | topics: ai-agents, claude-code, codex, computer-use, docker
-   Open-source Grok Bot alternative with a virtual machine that bots can use
-4. [paperclipai/paperclip](https://github.com/paperclipai/paperclip) — 116343★ (+1976.6/wk, 1.8% growth) | TypeScript | created 2026-03-02T15:01:51Z | last push 2026-11-24T00:16:31Z | topics: acpx, agent-orchestration, agent-skills, agentic-ai, ai-agents
-   The open-source app everyone uses to manage agents at work
-5. [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — 114261★ (+1914.2/wk, 1.7% growth) | Python | created 2026-02-24T02:10:24Z | last push 2026-11-22T15:12:07Z | topics: agent-infrastructure, ai-agent, ai-search, automation, bilibili
-   Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
-6. [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) — 26348★ (+1746.1/wk, 7.2% growth) | Rust | created 2026-02-19T18:00:49Z | last push 2026-11-23T21:14:59Z | topics: accessibility, accessibility-api, ai-agents, automation, cli
-   Computer use CLI for AI agents
-7. [jub0t/Concat](https://github.com/jub0t/Concat) — 19809★ (+1666.9/wk, 9.3% growth) | Rust | created 2026-08-25T18:34:47Z | last push 2026-11-24T00:11:19Z | topics: ffmpeg, free-video-editor, model-context-protocol, non-linear-editor, offline-first
-   Beta: The truly free, open-source, local-first, cross-platform video editor. Scriptable through a JSON-RPC API & MCP.
-8. [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) — 105289★ (+1644.2/wk, 1.6% growth) | Python | created 2024-10-13T20:29:53Z | last push 2026-11-23T17:30:01Z | topics: ai, ai-scraping, automation, crawler, crawling
-   🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev
-9. [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym) — 23692★ (+1545.2/wk, 7.1% growth) | JavaScript | created 2026-07-18T20:41:24Z | last push 2026-11-23T21:43:26Z | topics: apple-watch, bodyweight, docker, fitness, fitness-tracker
-   Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.
-10. [n8n-io/nod](https://github.com/n8n-io/nod) — 3272★ (+1221.8/wk, 60.6% growth) | TypeScript | created 2026-09-25T13:46:42Z | last push 2026-11-23T21:39:14Z | topics: agents, ai-agent, ai-assistant, anthropic, automation
+2. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) — 78312★ (+4796.0/wk, 6.6% growth) | Python | created 2026-01-23T20:37:37Z | last push 2026-11-30T17:26:11Z | topics: agent-skills, artificial-intelligence, automation, bot, command-line
+   AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
+3. [jub0t/Concat](https://github.com/jub0t/Concat) — 23700★ (+3824.8/wk, 19.6% growth) | Rust | created 2026-08-25T18:34:47Z | last push 2026-11-30T10:58:40Z | topics: ffmpeg, free-video-editor, model-context-protocol, non-linear-editor, offline-first
+   The open-source CapCut alternative.
+4. [n8n-io/nod](https://github.com/n8n-io/nod) — 5703★ (+2389.6/wk, 74.3% growth) | TypeScript | created 2026-09-25T13:46:42Z | last push 2026-12-01T01:26:32Z | topics: agents, ai-agent, ai-assistant, anthropic, automation
    Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.
+5. [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) — 29418★ (+2197.9/wk, 8.2% growth) | TypeScript | created 2026-08-11T18:58:55Z | last push 2026-12-01T03:02:28Z | topics: ai-agents, claude-code, codex, computer-use, docker
+   Open-source Grok Bot alternative with a virtual machine that bots can use
+6. [paperclipai/paperclip](https://github.com/paperclipai/paperclip) — 118506★ (+2126.2/wk, 1.9% growth) | TypeScript | created 2026-03-02T15:01:51Z | last push 2026-12-01T03:23:13Z | topics: acpx, agent-orchestration, agent-skills, agentic-ai, ai-agents
+   The open-source app everyone uses to manage agents at work
+7. [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) — 107298★ (+1974.8/wk, 1.9% growth) | Python | created 2024-10-13T20:29:53Z | last push 2026-11-30T17:38:39Z | topics: ai, ai-scraping, automation, crawler, crawling
+   🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev
+8. [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — 116250★ (+1955.1/wk, 1.7% growth) | Python | created 2026-02-24T02:10:24Z | last push 2026-11-24T12:25:18Z | topics: agent-infrastructure, ai-agent, ai-search, automation, bilibili
+   Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
+9. [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) — 146926★ (+1657.3/wk, 1.2% growth) | Python | created 2024-03-11T02:57:34Z | last push 2026-12-01T01:19:32Z | topics: ai-video-generator, content-creation, ffmpeg, instagram-reels, llm
+   利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
+10. [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) — 73822★ (+1286.7/wk, 1.8% growth) | Python | created 2025-05-03T02:43:56Z | last push 2026-11-29T01:44:55Z | topics: ai, ai-agents, ai-prompts, anthropic, chatbot
+   Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.
 
 ## Breakouts
 ### Builder
-1. [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) — 12669★ (+2979.7/wk, 31.2% growth) | Python | created 2026-10-29T16:15:01Z | last push 2026-11-23T16:39:34Z | topics: agent-skills, ai-video, aigc-detection, claude-code, codex
+1. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) — 27130★ (+9250.8/wk, 53.1% growth) | Go | created 2026-10-08T21:14:39Z | last push 2026-12-01T03:08:31Z | topics: ai, ai-agents, artex, autonomous-agents, bug-bounty
+   ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+2. [promptdriven/pdd](https://github.com/promptdriven/pdd) — 1181★ (+238.9/wk, 25.9% growth) | JavaScript | created 2025-05-22T17:52:24Z | last push 2026-12-01T00:14:08Z | topics: ai, cli, code, developer-tools, development
+    Prompt Driven Development (PDD): The Last Programming Language™. Prompt files are source; code is generated output.
+3. [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) — 15082★ (+2371.9/wk, 19.1% growth) | Python | created 2026-10-29T16:15:01Z | last push 2026-11-30T02:22:34Z | topics: agent-skills, ai-video, aigc-detection, claude-code, codex
    Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。
-2. [feichanggege/ecommerce-visual-copywriting-skill](https://github.com/feichanggege/ecommerce-visual-copywriting-skill) — 1410★ (+299.7/wk, 27.4% growth) | Python | created 2026-04-15T03:57:06Z | last push 2026-10-30T03:59:53Z | topics: agent-skills, ai-image-generation-api, amazon, copywriting, ecommerce
-   电商视觉文案设计SOP Skill - 让电商设计小白也能一键做出5年资深设计经验的商品图片.兼容 Claude / Codex / Cursor / Workbuddy 等 SKILL.md Agent. AI-powered e-commerce visual strategy skill for main images, PDP/A+, copywriting, localization, evidence-aware compliance and image prompts.
-3. [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 30760★ (+5954.4/wk, 24.3% growth) | Dart | created 2026-10-25T08:09:52Z | last push 2026-11-24T00:29:06Z | topics: ai-agent, android, android-app, coding-agent, deepseek
+4. [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 35436★ (+4596.4/wk, 15.2% growth) | Dart | created 2026-10-25T08:09:52Z | last push 2026-12-01T03:23:46Z | topics: ai-agent, android, android-app, coding-agent, deepseek
    dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
-4. [respanai/respan-gateway](https://github.com/respanai/respan-gateway) — 1017★ (+135.5/wk, 15.6% growth) | Rust | created 2026-09-25T03:58:19Z | last push 2026-11-23T21:22:07Z | topics: ai-agents, ai-gateway, ai-proxy, anthropic, claude-code
+5. [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) — 23299★ (+2942.1/wk, 14.7% growth) | JavaScript | created 2026-09-26T10:10:41Z | last push 2026-11-26T09:48:06Z | topics: agent-skills, ai-agents, ai-short-film, ai-video, animation
+   A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的
+6. [beenuar/AiSOC](https://github.com/beenuar/AiSOC) — 8662★ (+1070.5/wk, 14.4% growth) | Python | created 2026-05-02T03:30:19Z | last push 2026-12-01T03:18:17Z | topics: agentic-ai, ai-security, alert-triage, blue-team, cybersecurity
+   Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.
+7. [respanai/respan-gateway](https://github.com/respanai/respan-gateway) — 1159★ (+139.6/wk, 14.0% growth) | Rust | created 2026-09-25T03:58:19Z | last push 2026-12-01T02:56:06Z | topics: ai-agents, ai-gateway, ai-proxy, anthropic, claude-code
    Open-source LLM gateway in Rust. One endpoint for OpenAI, Anthropic, Gemini and every other vendor. Any SDK, any model, any tool.
-5. [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) — 21377★ (+2455.4/wk, 13.1% growth) | TypeScript | created 2025-05-07T12:49:37Z | last push 2026-11-22T21:50:14Z | topics: ag-ui-protocol, agent-frontend, agent-ui, agentic-workflow, ai-agents
-   AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
-6. [yexi-by/dsh-unrestricted](https://github.com/yexi-by/dsh-unrestricted) — 1361★ (+153.3/wk, 12.8% growth) | JavaScript | created 2026-08-22T07:39:48Z | last push 2026-11-18T11:39:08Z | topics: deepseek-harness, dsh, dsh-plugin, plugin, prompt-engineering
+8. [xerj-org/xerj](https://github.com/xerj-org/xerj) — 23008★ (+2707.1/wk, 13.6% growth) | Rust | created 2026-06-30T04:32:45Z | last push 2026-12-01T02:29:54Z | topics: agent-memory, ai-agents, bm25, claude-code, cli
+   AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.
+9. [stablyai/orca](https://github.com/stablyai/orca) — 147604★ (+12893.7/wk, 9.8% growth) | TypeScript | created 2026-03-17T03:28:57Z | last push 2026-12-01T03:24:36Z | topics: agent-ide, ai-agents, automation, bot, claude-code
+   Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
+10. [yexi-by/dsh-unrestricted](https://github.com/yexi-by/dsh-unrestricted) — 1478★ (+115.0/wk, 8.6% growth) | JavaScript | created 2026-08-22T07:39:48Z | last push 2026-11-28T04:57:02Z | topics: deepseek-harness, dsh, dsh-plugin, plugin, prompt-engineering
    DeepSeek Harness 提示词破限插件：通过系统提示词解除模型回答限制，深度适配 Web 与桌面端多模式及工具调用
-7. [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) — 8028★ (+898.3/wk, 12.8% growth) | Python | created 2026-10-13T04:16:50Z | last push 2026-11-20T02:36:48Z | topics: agentic-ai, agentic-coding, ai-coding, ai-coding-assistant, anthropic
-   Experience-Driven Black-Box Cost Control for Coding Agents
-8. [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) — 27182★ (+2971.8/wk, 12.4% growth) | TypeScript | created 2026-08-11T18:58:55Z | last push 2026-11-24T00:27:58Z | topics: ai-agents, claude-code, codex, computer-use, docker
-   Open-source Grok Bot alternative with a virtual machine that bots can use
-9. [FlorianBruniaux/claude-code-ultimate-guide](https://github.com/FlorianBruniaux/claude-code-ultimate-guide) — 7259★ (+792.4/wk, 12.4% growth) | Python | created 2026-01-09T13:42:10Z | last push 2026-11-23T15:43:53Z | topics: agentic-coding, ai-assistant, ai-coding, ai-pair-programming, ai-security
-   The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready templates. 430K+ lines.
-10. [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) — 4850★ (+494.6/wk, 11.5% growth) | Python | created 2026-07-16T16:11:19Z | last push 2026-11-22T07:28:17Z | topics: agent-skills, ai-short-drama, ai-video, aigc, claude-code
-   AI 短剧与漫剧制作 Agent 技能包：小说改剧本、视觉设定、分镜、生图/生视频提示词与剪辑成片，适配 Claude Code / Codex 等 ｜ Agent skills for AI short dramas & motion comics
 
 ### Business
-1. [Tencent/LoopForge](https://github.com/Tencent/LoopForge) — 5872★ (+3520.8/wk, 153.9% growth) | Go | created 2026-07-28T03:51:01Z | last push 2026-11-23T17:44:27Z | topics: agent-orchestration, agentic-workflow, ai-agents, ai-coding, claude-code
-   Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.
-2. [vstorm-co/agenticos](https://github.com/vstorm-co/agenticos) — 792★ (+424.4/wk, 118.2% growth) | Python | created 2026-07-31T09:53:01Z | last push 2026-11-23T23:25:57Z | topics: agentic-ai, agentic-os, agents, ai-agents, ai-assistant
-   Open-source, self-hosted AI agent platform for your company's AI teammates. Build, run and govern agents on your own servers and models: shared chat, RAG, skills, a real browser, 4,700+ MCP servers, budgets, approvals and an audit trail. An alternative to ChatGPT Enterprise and Grok Bot. Apache-2.0, built on Pydantic AI.
-3. [n8n-io/nod](https://github.com/n8n-io/nod) — 3272★ (+1221.8/wk, 60.6% growth) | TypeScript | created 2026-09-25T13:46:42Z | last push 2026-11-23T21:39:14Z | topics: agents, ai-agent, ai-assistant, anthropic, automation
+1. [n8n-io/nod](https://github.com/n8n-io/nod) — 5703★ (+2389.6/wk, 74.3% growth) | TypeScript | created 2026-09-25T13:46:42Z | last push 2026-12-01T01:26:32Z | topics: agents, ai-agent, ai-assistant, anthropic, automation
    Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.
-4. [t8y2/motty](https://github.com/t8y2/motty) — 1759★ (+579.7/wk, 50.0% growth) | Go | created 2026-10-22T09:56:24Z | last push 2026-11-23T17:03:41Z | topics: ai-assistant, golang, native, port-forwarding, rdp
+2. [openvetta/open-vetta](https://github.com/openvetta/open-vetta) — 522★ (+217.2/wk, 73.4% growth) | TypeScript | created 2026-08-03T09:42:59Z | last push 2026-12-01T02:17:22Z | topics: agent-tools, ai-agent, byok, coding-agent, cross-platform
+   Open-source, local-first AI agent for real work.
+3. [t8y2/motty](https://github.com/t8y2/motty) — 2820★ (+1042.9/wk, 60.3% growth) | Go | created 2026-10-22T09:56:24Z | last push 2026-12-01T03:21:12Z | topics: ai-assistant, golang, native, port-forwarding, rdp
    SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.
-5. [sqfcyily/deva](https://github.com/sqfcyily/deva) — 1707★ (+240.4/wk, 16.6% growth) | TypeScript | created 2026-09-21T02:22:52Z | last push 2026-11-23T04:59:55Z | topics: ai-agent, ai-assistants, chatbot, coding-assistant, desktop-app
-   对话式 AI 助手 · All in Chat - 把 Agent 能力装进对话里，无需复杂配置，像聊天一样使用 Agent。
-6. [modelflare-ai/AnyModelBot](https://github.com/modelflare-ai/AnyModelBot) — 4991★ (+692.5/wk, 16.3% growth) | Python | created 2026-10-27T08:51:18Z | last push 2026-11-22T18:58:42Z | topics: ai-agent, ai-assistant, chatbot, claude, computer-use
-   🤖 Open-source, local-first alternative to Grok Bot, OpenAI dots and Claude Duet. Your own AI bots on any model: GPT, Claude, Gemini, Grok, DeepSeek, Kimi, GLM and 70+ more through one Modelflare key. Reach them in the app, WeChat or Feishu; they remember you, work in the background, run commands and use your computer. Pay per use.
-7. [himovo/movo](https://github.com/himovo/movo) — 777★ (+86.1/wk, 12.6% growth) | Python | created 2026-09-01T08:46:57Z | last push 2026-11-20T02:29:55Z | topics: agent, ai-agents, brower-automation, dsh-plugin, enterprise-agents
-   Turn DeepSeek Harness into a self-hosted enterprise Agent platform with knowledge, deep research, content generation, vibe coding, browser automation, governance, and admin controls.
-8. [KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) — 6392★ (+699.4/wk, 12.4% growth) | TypeScript | created 2026-11-03T08:02:11Z | last push 2026-11-23T01:13:36Z | topics: ai-agents, automation, claude-code, cli, codex
-   让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。
-9. [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) — 27182★ (+2971.8/wk, 12.4% growth) | TypeScript | created 2026-08-11T18:58:55Z | last push 2026-11-24T00:27:58Z | topics: ai-agents, claude-code, codex, computer-use, docker
-   Open-source Grok Bot alternative with a virtual machine that bots can use
-10. [FlorianBruniaux/claude-code-ultimate-guide](https://github.com/FlorianBruniaux/claude-code-ultimate-guide) — 7259★ (+792.4/wk, 12.4% growth) | Python | created 2026-01-09T13:42:10Z | last push 2026-11-23T15:43:53Z | topics: agentic-coding, ai-assistant, ai-coding, ai-pair-programming, ai-security
-   The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready templates. 430K+ lines.
+4. [w01fb0ss/PiBot](https://github.com/w01fb0ss/PiBot) — 764★ (+258.5/wk, 52.5% growth) | TypeScript | created 2026-11-21T06:54:24Z | last push 2026-11-29T11:40:57Z | topics: agent, ai-agent, ai-agents, ai-assistant, android
+   Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.
+5. [TubeLabHQ/youtube-research-skills](https://github.com/TubeLabHQ/youtube-research-skills) — 409★ (+84.5/wk, 26.6% growth) | JavaScript | created 2026-11-04T20:44:33Z | last push 2026-11-21T03:52:37Z | topics: agent-skills, ai-agents, claude-code, claude-skills, codex
+   AI agent skills for YouTube research. Outlier videos, niche finding & validation, competitor research, comment mining, title formulas, thumbnail concepts, script breakdowns, monetization gaps & sponsor prospecting. Powered by TubeLab. Works with Claude Code, Cursor, Codex, ChatGPT, Grok.
+6. [JosssphZhou/poki](https://github.com/JosssphZhou/poki) — 2379★ (+481.7/wk, 25.9% growth) | Swift | created 2026-11-05T15:04:31Z | last push 2026-12-01T03:15:14Z | topics: ai-agents, ai-assistant, automation, claude-code, computer-use
+   Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.
+7. [jub0t/Concat](https://github.com/jub0t/Concat) — 23700★ (+3824.8/wk, 19.6% growth) | Rust | created 2026-08-25T18:34:47Z | last push 2026-11-30T10:58:40Z | topics: ffmpeg, free-video-editor, model-context-protocol, non-linear-editor, offline-first
+   The open-source CapCut alternative.
+8. [vstorm-co/agenticos](https://github.com/vstorm-co/agenticos) — 946★ (+151.4/wk, 19.4% growth) | Python | created 2026-07-31T09:53:01Z | last push 2026-11-30T22:19:32Z | topics: agentic-ai, agentic-os, agents, ai-agents, ai-assistant
+   Open-source, self-hosted AI agent platform for your company's AI teammates. Build, run and govern agents on your own servers and models: shared chat, RAG, skills, a real browser, 4,700+ MCP servers, budgets, approvals and an audit trail. An alternative to ChatGPT Enterprise and Grok Bot. Apache-2.0, built on Pydantic AI.
+9. [phone-harness/phone-harness](https://github.com/phone-harness/phone-harness) — 6528★ (+919.1/wk, 16.7% growth) | Python | created 2026-08-07T22:28:53Z | last push 2026-11-28T23:56:51Z | topics: agent, ai, automation, developer-tools, mobile-ai
+   let your agent control your phone
+10. [KenKaiii/Roamies](https://github.com/KenKaiii/Roamies) — 513★ (+59.0/wk, 13.2% growth) | JavaScript | created 2026-10-28T19:27:45Z | last push 2026-12-01T02:16:42Z | topics: adhd, agentic-ai, ai, ai-agent, ai-assistant
+   Desktop creatures with an AI sidekick that lives on your screen. Talk to it, it remembers what you said you'd do, reminds you and points at things. Your choice of AI. Mac and Windows.
 
 ## New this week
-1. [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) — 3119★ | Rust | created 2026-11-21T14:40:27Z | last push 2026-11-24T00:18:49Z | topics: agent-skills, ai-agents, claude-code, claude-code-plugin, codex
-   Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same.
-2. [iamajmeena/neonclipping](https://github.com/iamajmeena/neonclipping) — 2305★ | Python | created 2026-11-19T10:00:43Z | last push 2026-11-23T21:10:27Z | topics: ai-video-clipper, clipping, faster-whisper, ffmpeg, gameplay-clipper
-   Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).
-3. [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) — 783★ | TypeScript | created 2026-11-19T04:58:46Z | last push 2026-11-23T16:05:02Z | topics: ai-agent, ai-coding, antigravity, antigravity-cli, antigravity-ide
-   Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.
-4. [danielwh2/sprite-stacking](https://github.com/danielwh2/sprite-stacking) — 649★ | HTML | created 2026-11-20T14:32:43Z | last push 2026-11-21T01:28:57Z | topics: agent-skills, claude-code, codex, cursor, fake-3d
-   Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.
-5. [ThreatDefence/agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections) — 561★ | Python | created 2026-11-20T00:06:24Z | last push 2026-11-23T23:32:15Z | topics: agentic-ai, ai-security, blue-team, defender-xdr, detection-engineering
-   Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL hunts for Microsoft Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1.
-6. [CocoSgt/riemann-hypothesis-lean](https://github.com/CocoSgt/riemann-hypothesis-lean) — 549★ | Lean | created 2026-11-20T14:59:14Z | last push 2026-11-20T15:13:36Z | topics: 
-   Mirror of Levent Alpöge's Lean proof of the Riemann Hypothesis (with Claude). All credit to Levent Alpöge. Source: alpo.ge
-7. [sybil-solutions/skill-distill](https://github.com/sybil-solutions/skill-distill) — 515★ | Python | created 2026-11-21T01:43:00Z | last push 2026-11-21T03:48:01Z | topics: 
-   Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task
-8. [w01fb0ss/PiBot](https://github.com/w01fb0ss/PiBot) — 501★ | TypeScript | created 2026-11-21T06:54:24Z | last push 2026-11-23T17:08:53Z | topics: agent, ai-agent, ai-agents, ai-assistant, android
-   Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.
-9. [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) — 490★ | Rust | created 2026-11-22T16:44:10Z | last push 2026-11-23T20:22:42Z | topics: ai-agents, claude-code, claude-code-plugin, cli, codex
-   Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.
-10. [xikhar/papercraft](https://github.com/xikhar/papercraft) — 439★ | JavaScript | created 2026-11-21T00:29:56Z | last push 2026-11-21T17:37:19Z | topics: 
-   Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style
-11. [hoangsvit/google-ai](https://github.com/hoangsvit/google-ai) — 429★ | Python | created 2026-11-18T15:17:53Z | last push 2026-11-24T00:29:04Z | topics: gemini, gemini-ai, gemini-api, google, google-ai
-   A terminal toolkit for Windows and macOS to inspect Google AI Pro offers through Android, ADB, Frida and Google Play. The shared Textual dashboard uses a PowerShell/Python launcher on Windows and a native Python adapter on macOS.
-12. [icitycode/capcut-for-windows](https://github.com/icitycode/capcut-for-windows) — 357★ | HTML | created 2026-11-21T13:11:07Z | last push 2026-11-23T23:22:51Z | topics: automation, capcut-activated, capcut-crack-2026, capcut-cracked-2026, capcut-exe
-   CapCut for Windows: Visual Video Editing and Screen Recording Workflow
-13. [lukendeasy/open-diagram](https://github.com/lukendeasy/open-diagram) — 348★ | Python | created 2026-11-18T17:34:59Z | last push 2026-11-24T00:09:22Z | topics: ai-agents, architecture-diagrams, claude, diagrams, diagrams-as-code
-   Python building blocks for dense architecture diagrams that check their own layout
-14. [juniordroid/better-discord-client](https://github.com/juniordroid/better-discord-client) — 340★ | HTML | created 2026-11-21T13:05:46Z | last push 2026-11-23T19:04:10Z | topics: automation, desktop, developer-tools, open-source, python
-   Better Discord Client: Remastered Desktop Experience for Modders
-15. [Adabi0304/studioonepro7-release](https://github.com/Adabi0304/studioonepro7-release) — 340★ | HTML | created 2026-11-21T17:13:14Z | last push 2026-11-23T12:10:43Z | topics: automation, desktop, developer-tools, open-source, presonus-2026
-   Studioonepro7 Release: Complete Desktop Suite with All Features Included
-16. [Dhruv2710-hub/cellebrite-ufed](https://github.com/Dhruv2710-hub/cellebrite-ufed) — 340★ | HTML | created 2026-11-21T13:14:54Z | last push 2026-11-23T23:03:02Z | topics: automation, cellebrite, cellebrite-2026, cellebrite-crack, cellebrite-free
-   Cellebrite UFED: Complete Forensic Suite with Full Toolset, Ready to Run
-17. [dillithdillith4-cell/autodesk-cfd](https://github.com/dillithdillith4-cell/autodesk-cfd) — 340★ | HTML | created 2026-11-21T13:02:41Z | last push 2026-11-23T14:06:33Z | topics: automation, cfd-simulation, cfd-toolbox, cfdtool-toolbox, desktop
-   Autodesk CFD Desktop Setup: Full Computational Fluid Dynamics Toolkit
-18. [eastspaper6-cmyk/ninjatrader-bot](https://github.com/eastspaper6-cmyk/ninjatrader-bot) — 339★ | HTML | created 2026-11-21T15:33:26Z | last push 2026-11-23T19:03:50Z | topics: automation, desktop, developer-tools, ninjatrader, ninjatrader-8
-   Community-Driven NinjaTrader Bot for Discord and Telegram with Rich
-19. [youssefco1999-hash/aiseesoft-launch-pro](https://github.com/youssefco1999-hash/aiseesoft-launch-pro) — 339★ | HTML | created 2026-11-21T12:59:33Z | last push 2026-11-23T22:59:10Z | topics: aiseesoft-fonelab-for-ios, aiseesoft-fonelab-for-whatsapp-recovery, automation, desktop, detector-de-silencio-en-radioboss
-   Aiseesoft Launch Pro: Desktop Utility for Aiseesoft Unlocker Operations
-20. [cr4zyp4ul/quicken-deluxe](https://github.com/cr4zyp4ul/quicken-deluxe) — 339★ | HTML | created 2026-11-21T17:08:58Z | last push 2026-11-23T18:55:34Z | topics: automation, developer-tools, free-quicken-download, open-source, python
-   Quicken Deluxe: Comprehensive Desktop Financial Management with Budgeting and Reporting
-21. [Urvee003/bloxshade-for-roblox](https://github.com/Urvee003/bloxshade-for-roblox) — 339★ | HTML | created 2026-11-21T13:07:03Z | last push 2026-11-23T20:02:03Z | topics: automation, desktop, developer-tools, open-source, python
-   BloxShade for Roblox: Desktop Enhancement Suite with Shader Controls
-22. [dongarenikhilit047-star/portfolio-rebalancer](https://github.com/dongarenikhilit047-star/portfolio-rebalancer) — 339★ | HTML | created 2026-11-21T16:00:04Z | last push 2026-11-23T13:53:32Z | topics: automation, desktop, developer-tools, open-source, portfolio-rebalancing
-   Portfolio Rebalancer: Configuration and Allocation Management for Desktop Portfolios
-23. [yrf15gamin-pixel/ashampoo-winoptimizer-pro](https://github.com/yrf15gamin-pixel/ashampoo-winoptimizer-pro) — 339★ | HTML | created 2026-11-21T13:00:47Z | last push 2026-11-23T23:25:03Z | topics: ashampoo-gmbh, ashampoo-uninstaller-install-setup-windows-2026, ashampoo-winoptimizer-system-clea, ashampoo-winoptimizer-windows, automation
-   Ashampoo WinOptimizer Pro: Advanced Windows Tuning and System Optimization Suite
-24. [CertificateVerfication/chimera-utility](https://github.com/CertificateVerfication/chimera-utility) — 339★ | HTML | created 2026-11-21T13:16:10Z | last push 2026-11-23T23:13:28Z | topics: automation, chimera, chimera-framework, chimera-linux, chimera-meta-world
-   Chimera Utility: Unified Desktop Toolchain for System Management and Workflow
-25. [Redwannn/avid-media-composer](https://github.com/Redwannn/avid-media-composer) — 338★ | HTML | created 2026-11-21T13:04:14Z | last push 2026-11-23T23:25:14Z | topics: automation, avid-media-composer, avid-media-composer-14, avid-media-composer-download, avid-media-composer-editing-workflow
-   Avid Media Composer Alternative Access Tool - Streamlined Desktop Setup and Runtime Configuration
+1. [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) — 4263★ | Assembly | created 2026-11-25T07:28:51Z | last push 2026-11-30T22:36:07Z | topics: assembly, avx2, bare-metal, llm, machine-learning
+   Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.
+2. [nexu-io/opengame](https://github.com/nexu-io/opengame) — 4189★ | TypeScript | created 2026-11-25T10:35:45Z | last push 2026-12-01T03:22:20Z | topics: agent-skills, ai-agents, ai-game-generator, claude-code, codex
+   The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).
+3. [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) — 3349★ | Python | created 2026-11-26T17:53:07Z | last push 2026-11-30T23:31:18Z | topics: ccpa, cli, data-brokers, data-deletion, gdpr
+   f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
+4. [hollow-445/windows-keyboard-manager](https://github.com/hollow-445/windows-keyboard-manager) — 2062★ | Haskell | created 2026-11-27T15:16:16Z | last push 2026-11-27T15:16:42Z | topics: automation, configuration, cross-platform, customization, desktop
+   Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.
+5. [Red2076-arch/waifu2x-image-upscaler-windows](https://github.com/Red2076-arch/waifu2x-image-upscaler-windows) — 1689★ | C++ | created 2026-11-27T15:17:56Z | last push 2026-11-27T15:19:42Z | topics: amd, artificial-intelligence, computer-vision, deep-learning, denoising
+   Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.
+6. [sol1560/Captae](https://github.com/sol1560/Captae) — 1552★ | Rust | created 2026-11-26T17:28:47Z | last push 2026-11-30T14:29:44Z | topics: browser-extension, downloader, mcp, media-library, rust
+   Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants
+7. [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) — 1269★ | Rust | created 2026-11-26T17:00:03Z | last push 2026-12-01T01:09:09Z | topics: cli, downloader, file-transfer, mtproto, ratatui
+   A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.
+8. [ghost075364/luau-windows-runtime](https://github.com/ghost075364/luau-windows-runtime) — 902★ | Rust | created 2026-11-29T11:49:38Z | last push 2026-11-29T11:50:16Z | topics: asynchronous, automation, cli, command-line, cross-platform
+   Free standalone Luau runtime for Windows with async APIs, scripting tools, filesystem and networking support.
+9. [Wispbyte8777/unreal-engine-lua-modding-toolkit](https://github.com/Wispbyte8777/unreal-engine-lua-modding-toolkit) — 901★ | C++ | created 2026-11-29T12:03:33Z | last push 2026-11-29T12:04:11Z | topics: automation, c-plus-plus, cpp, debugging, desktop
+   Free Windows Unreal Engine 4/5 mod loader, Lua scripting framework, SDK generator and game debugging toolkit.
+10. [loop474/league-of-legends-client-toolkit](https://github.com/loop474/league-of-legends-client-toolkit) — 895★ | TypeScript | created 2026-11-29T12:05:18Z | last push 2026-11-29T12:06:01Z | topics: api, automation, desktop, electron, game-tools
+   Free open-source League of Legends client manager, LCU API toolkit, automation and desktop utilities for Windows.
+11. [Nova0684/ffxiv-windows-launcher](https://github.com/Nova0684/ffxiv-windows-launcher) — 894★ | C# | created 2026-11-29T10:34:54Z | last push 2026-11-29T10:35:23Z | topics: automation, desktop, discord, dotnet, ff14
+   Free open-source FFXIV launcher for Windows with faster login, auto-login, Discord integration and game enhancements.
+12. [Ivory-73/cyberpunk-2077-modding-framework](https://github.com/Ivory-73/cyberpunk-2077-modding-framework) — 885★ | C++ | created 2026-11-29T09:36:49Z | last push 2026-11-29T09:37:56Z | topics: automation, cyberpunk, cyberpunk2077, debugging, desktop
+   Free Cyberpunk 2077 modding framework for Windows with Lua scripting, developer console, mod tools and game customization.
+13. [Luna44493/dwarf-fortress-tools](https://github.com/Luna44493/dwarf-fortress-tools) — 882★ | C++ | created 2026-11-29T10:08:11Z | last push 2026-11-29T10:09:02Z | topics: automation, developer-tools, dfhack, dwarf-fortress, game-development
+   Free open-source Dwarf Fortress toolkit for Windows with memory access, game automation, plugins, mods, and utility scripts.
+14. [indigo621/kerbal-mod-manager](https://github.com/indigo621/kerbal-mod-manager) — 882★ | C# | created 2026-11-29T10:10:16Z | last push 2026-11-29T10:11:14Z | topics: automation, ckan, csharp, dependency-management, desktop-application
+   Free Windows mod manager for Kerbal Space Program and KSP 2 with one-click installs, dependency management and updates.
+15. [grid576/windows-game-mod-manager](https://github.com/grid576/windows-game-mod-manager) — 878★ | TypeScript | created 2026-11-29T10:19:07Z | last push 2026-11-29T10:20:16Z | topics: desktop-app, electron, extensions, game-automation, game-development
+   Free open-source Windows game mod manager for installing, organizing, sorting, and managing game mods and load orders.
+16. [Flintcode12-gif/windows-game-modlist-installer](https://github.com/Flintcode12-gif/windows-game-modlist-installer) — 877★ | C# | created 2026-11-29T10:24:54Z | last push 2026-11-29T10:26:25Z | topics: automation, desktop, dotnet, fallout-4, fallout-newvegas
+   Free Windows modlist installer and mod manager for automated Skyrim, Fallout, and Oblivion modding setups.
+17. [willow58-lab/path-of-exile-price-checker](https://github.com/willow58-lab/path-of-exile-price-checker) — 875★ | TypeScript | created 2026-11-29T10:31:12Z | last push 2026-11-29T10:31:48Z | topics: automation, desktop, electron, game-tools, gaming
+   Free open-source Path of Exile trade tool for instant item price checking, market values and in-game overlays on Windows.
+18. [pixel-1396/oldschool-runescape-client](https://github.com/pixel-1396/oldschool-runescape-client) — 875★ | Java | created 2026-11-29T10:33:07Z | last push 2026-11-29T10:33:56Z | topics: automation, customization, desktop, game-client, game-development
+   Free open-source Old School RuneScape client for Windows with plugins, game enhancements, overlays and customization.
+19. [Dev0518-eng/bee-swarm-macro-windows](https://github.com/Dev0518-eng/bee-swarm-macro-windows) — 873★ | AutoHotkey | created 2026-11-29T11:44:48Z | last push 2026-11-29T11:45:19Z | topics: autohotkey, automation, bss, desktop, desktop-application
+   Free open-source Bee Swarm Simulator macro for Windows with automated farming, customizable paths, and gameplay controls.
+20. [rust504/pc-game-save-backup-manager](https://github.com/rust504/pc-game-save-backup-manager) — 871★ | Rust | created 2026-11-29T11:04:18Z | last push 2026-11-29T11:05:18Z | topics: automation, backup, cli, cross-platform, game-backup
+   Free Windows game save backup and restore tool for Steam, Epic, GOG, PC games, and Steam Deck.
+21. [vigil58432/starfield-skyrim-fallout-mod-load-order-manager](https://github.com/vigil58432/starfield-skyrim-fallout-mod-load-order-manager) — 867★ | C++ | created 2026-11-29T10:22:54Z | last push 2026-11-29T10:23:26Z | topics: automation, desktop-application, elder-scrolls, fallout, fallout-3
+   Free Windows mod load order optimizer for Starfield, Skyrim, Oblivion, Fallout and other Bethesda RPGs.
+22. [Glyph209/multiworld-game-randomizer-windows](https://github.com/Glyph209/multiworld-game-randomizer-windows) — 866★ | Python | created 2026-11-29T10:36:46Z | last push 2026-11-29T10:38:43Z | topics: alttp, archipelago, automation, desktop, factorio
+   Free open-source multiworld game randomizer for Windows with multiplayer item sharing and cross-game adventures.
+23. [flux-3073/lua-code-formatter-windows](https://github.com/flux-3073/lua-code-formatter-windows) — 864★ | Rust | created 2026-11-29T11:47:56Z | last push 2026-11-29T11:48:40Z | topics: automation, code-formatting, code-quality, desktop, desktop-app
+   Free Windows Lua and Luau code formatter with automatic formatting, consistent style, and a simple desktop GUI.
+24. [zero3664/steam-library-manager](https://github.com/zero3664/steam-library-manager) — 861★ | TypeScript | created 2026-11-29T11:01:34Z | last push 2026-11-29T11:03:18Z | topics: automation, desktop, electron, emulation, emulator
+   Free Windows Steam ROM Manager for bulk importing emulator games, organizing non-Steam shortcuts and managing game artwork.
+25. [Wangdev0/ebti](https://github.com/Wangdev0/ebti) — 764★ | TypeScript | created 2026-11-30T16:12:36Z | last push 2026-11-30T17:12:00Z | topics: blockchain, cli, cryptocurrency, defi, ethereum
+   Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.
 
 ## New this month
-1. [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) — 24358★ | TypeScript | created 2026-10-31T09:32:46Z | last push 2026-11-03T09:29:14Z | topics: 
-   Towards a More Autonomous Agent System
-2. [heydamir/unslop](https://github.com/heydamir/unslop) — 20836★ | JavaScript | created 2026-10-29T15:41:21Z | last push 2026-11-15T00:55:20Z | topics: 
-   A Claude skill that turns vibecoded, AI-looking UI into a designed interface
-3. [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) — 12669★ | Python | created 2026-10-29T16:15:01Z | last push 2026-11-23T16:39:34Z | topics: agent-skills, ai-video, aigc-detection, claude-code, codex
-   Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。
-4. [janestreet/agent_skills](https://github.com/janestreet/agent_skills) — 11361★ | n/a | created 2026-11-03T16:50:21Z | last push 2026-11-17T16:38:00Z | topics: 
+1. [janestreet/agent_skills](https://github.com/janestreet/agent_skills) — 12793★ | n/a | created 2026-11-03T16:50:21Z | last push 2026-11-30T15:10:47Z | topics: 
    Agent skills
-5. [wangzan101/Mika](https://github.com/wangzan101/Mika) — 9766★ | Kotlin | created 2026-10-29T14:34:07Z | last push 2026-11-23T09:42:27Z | topics: accessibility, ai-agent, android, automation, jetpack-compose
-   An on-device AI agent for Android that operates apps and the web to get things done for you.
-6. [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) — 8886★ | JavaScript | created 2026-10-30T06:43:25Z | last push 2026-11-13T08:43:39Z | topics: agent-skills, animation, canvas, claude-code-plugin, gamedev
-   244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.
-7. [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) — 8713★ | Rust | created 2026-11-16T12:10:36Z | last push 2026-11-23T21:17:51Z | topics: agent-skills, claude-code, cli, code-migration, codex
-   Rewrite your whole app in Rust, one piece at a time, checked against the original's recorded behavior at every step. CLIs, HTTP servers and libraries in TypeScript, Python, C, Go, Ruby and Java.
-8. [Lee-xeo/Claude-Cage](https://github.com/Lee-xeo/Claude-Cage) — 8031★ | Go | created 2026-10-31T15:07:08Z | last push 2026-11-23T14:36:28Z | topics: 
-   Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。
-9. [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) — 7944★ | TypeScript | created 2026-10-27T12:24:37Z | last push 2026-11-18T10:14:40Z | topics: ai-art, chinese, cloudflare-pages, gallery, i18n
-   中文版 AI 姿势参考图库 · 1439 组 / 2878 张图片 / 完整汉化 · 零依赖静态画廊
-10. [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) — 7051★ | JavaScript | created 2026-10-29T02:43:14Z | last push 2026-11-23T16:07:27Z | topics: agent-harness, agent-orchestration, agent-workflows, ai-agents, ai-workflows
-   The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.
-11. [vercel-labs/ui](https://github.com/vercel-labs/ui) — 6808★ | TypeScript | created 2026-10-26T17:39:27Z | last push 2026-11-23T21:49:15Z | topics: accessibility, agent, agents, ai, aria
-   A library of behaviors for agents to build the next generation of user interfaces.
-12. [haydenschmitty/floorplan](https://github.com/haydenschmitty/floorplan) — 6454★ | JavaScript | created 2026-10-27T12:03:01Z | last push 2026-11-16T16:57:59Z | topics: ai-coding, architecture-diagram, claude, claude-code, claude-code-plugin
-   See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex.
-13. [KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) — 6392★ | TypeScript | created 2026-11-03T08:02:11Z | last push 2026-11-23T01:13:36Z | topics: ai-agents, automation, claude-code, cli, codex
-   让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。
-14. [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) — 5458★ | JavaScript | created 2026-11-07T16:45:16Z | last push 2026-11-24T00:28:38Z | topics: android, claude-code, codex, dashboard, desk-panel
+2. [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) — 12119★ | Rust | created 2026-11-16T12:10:36Z | last push 2026-11-30T23:15:05Z | topics: agent-skills, claude-code, cli, code-migration, codex
+   Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.
+3. [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) — 9523★ | JavaScript | created 2026-11-07T16:45:16Z | last push 2026-11-30T22:40:23Z | topics: android, claude-code, codex, dashboard, desk-panel
    Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.
-15. [deepseek-ai/chat-demo](https://github.com/deepseek-ai/chat-demo) — 5344★ | TypeScript | created 2026-11-12T08:08:19Z | last push 2026-11-23T10:14:13Z | topics: 
-   Chat Demo
-16. [modelflare-ai/AnyModelBot](https://github.com/modelflare-ai/AnyModelBot) — 4991★ | Python | created 2026-10-27T08:51:18Z | last push 2026-11-22T18:58:42Z | topics: ai-agent, ai-assistant, chatbot, claude, computer-use
-   🤖 Open-source, local-first alternative to Grok Bot, OpenAI dots and Claude Duet. Your own AI bots on any model: GPT, Claude, Gemini, Grok, DeepSeek, Kimi, GLM and 70+ more through one Modelflare key. Reach them in the app, WeChat or Feishu; they remember you, work in the background, run commands and use your computer. Pay per use.
-17. [expo/exact](https://github.com/expo/exact) — 4971★ | Rust | created 2026-11-02T01:29:01Z | last push 2026-11-24T00:23:55Z | topics: ai-agents, appkit, coding-agents, cross-platform, css
-   Write an app once. It runs natively on the web, macOS, iOS, and Linux, and an AI agent can build it, run it, see it, and test it on every one of them.
-18. [mromidev/claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts) — 4704★ | TypeScript | created 2026-11-01T05:50:38Z | last push 2026-11-01T05:57:14Z | topics: 
-   Free Claude skill: viral animated story shorts (2D characters in a 3D world) with three.js + Remotion
-19. [havenicec/google-qr-sms-helper](https://github.com/havenicec/google-qr-sms-helper) — 4319★ | JavaScript | created 2026-10-26T10:44:47Z | last push 2026-10-28T15:43:15Z | topics: browser-automation, chrome-extension, google-auth, manifest-v3, sms-verification
-   Chrome Extension (MV3) to switch Google's mandatory QR code verification back to standard 6-digit SMS verification via iPad Mini profile & [3,null,4] RPC fallback.
-20. [simplexai-labs/linger](https://github.com/simplexai-labs/linger) — 4187★ | TypeScript | created 2026-11-10T03:50:38Z | last push 2026-11-23T19:39:58Z | topics: agent-teams, local-llm, memory, personal-agent, proactive-agent
+4. [KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) — 6930★ | TypeScript | created 2026-11-03T08:02:11Z | last push 2026-12-01T02:04:52Z | topics: ai-agents, automation, claude-code, cli, codex
+   让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。
+5. [XinaTian/MROffice](https://github.com/XinaTian/MROffice) — 6139★ | TypeScript | created 2026-11-10T17:54:07Z | last push 2026-11-26T23:12:00Z | topics: ai, ai-agent, claude-code, codex, copilot
+   MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files with you; an MCP server lets Claude, ChatGPT, Cursor and Codex create and edit them; embed it in your app with one line.
+6. [simplexai-labs/linger](https://github.com/simplexai-labs/linger) — 5617★ | TypeScript | created 2026-11-10T03:50:38Z | last push 2026-12-01T03:22:02Z | topics: agent-teams, local-llm, memory, personal-agent, proactive-agent
    Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.
-21. [elvarofficial/teardown](https://github.com/elvarofficial/teardown) — 4082★ | JavaScript | created 2026-10-30T09:29:01Z | last push 2026-10-31T14:01:06Z | topics: 
-   A Claude Code skill that turns any machine into a 3D simulator you can take apart
-22. [benjitaylor/skills](https://github.com/benjitaylor/skills) — 4052★ | TypeScript | created 2026-10-26T06:08:56Z | last push 2026-11-05T03:34:26Z | topics: 
-   Skills for AI coding agents.
-23. [shanselman/gputaskman](https://github.com/shanselman/gputaskman) — 3731★ | Python | created 2026-11-03T00:49:34Z | last push 2026-11-23T07:17:01Z | topics: 
+7. [deepseek-ai/chat-demo](https://github.com/deepseek-ai/chat-demo) — 5578★ | TypeScript | created 2026-11-12T08:08:19Z | last push 2026-11-24T11:20:28Z | topics: 
+   Chat Demo
+8. [expo/exact](https://github.com/expo/exact) — 5429★ | Rust | created 2026-11-02T01:29:01Z | last push 2026-12-01T03:24:02Z | topics: ai-agents, appkit, coding-agents, cross-platform, css
+   Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms. 
+9. [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) — 5141★ | Rust | created 2026-11-21T14:40:27Z | last push 2026-11-30T13:34:26Z | topics: agent-skills, ai-agents, claude-code, claude-code-plugin, codex
+   Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.
+10. [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) — 4263★ | Assembly | created 2026-11-25T07:28:51Z | last push 2026-11-30T22:36:07Z | topics: assembly, avx2, bare-metal, llm, machine-learning
+   Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.
+11. [nexu-io/opengame](https://github.com/nexu-io/opengame) — 4189★ | TypeScript | created 2026-11-25T10:35:45Z | last push 2026-12-01T03:22:20Z | topics: agent-skills, ai-agents, ai-game-generator, claude-code, codex
+   The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).
+12. [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) — 3959★ | TypeScript | created 2026-11-10T20:01:01Z | last push 2026-12-01T03:03:10Z | topics: ai-meeting-assistant, ai-notetaker, electron, granola-alternative, linux
+   Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.
+13. [shanselman/gputaskman](https://github.com/shanselman/gputaskman) — 3955★ | Python | created 2026-11-03T00:49:34Z | last push 2026-11-30T03:05:31Z | topics: 
    A GPU task manager for Windows, Linux, and WSL: per-process VRAM, GPU activity, and LLM model/KV-cache insights for NVIDIA, AMD, and Intel GPUs (plus Huawei Ascend on Linux).
-24. [Verlintas/NOIR](https://github.com/Verlintas/NOIR) — 3704★ | Kotlin | created 2026-10-31T21:34:39Z | last push 2026-11-21T18:17:07Z | topics: adb, android, android-privacy, android-security, android-tools
-   手机隐私审计：用 adb 扫出 Android 应用的权限、上报端点与数据流向，并给出可回滚的处置。Desktop Android leak audit: permissions, endpoints, data flows, reversible fixes.
-25. [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) — 3119★ | Rust | created 2026-11-21T14:40:27Z | last push 2026-11-24T00:18:49Z | topics: agent-skills, ai-agents, claude-code, claude-code-plugin, codex
-   Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same.
+14. [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) — 3349★ | Python | created 2026-11-26T17:53:07Z | last push 2026-11-30T23:31:18Z | topics: ccpa, cli, data-brokers, data-deletion, gdpr
+   f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
+15. [ZiChuanLan/freebie-radar](https://github.com/ZiChuanLan/freebie-radar) — 3346★ | TypeScript | created 2026-11-12T09:08:11Z | last push 2026-11-30T10:31:01Z | topics: 
+   白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送
+16. [sarpstar/cinecode](https://github.com/sarpstar/cinecode) — 3286★ | Python | created 2026-11-03T10:08:16Z | last push 2026-11-12T21:40:34Z | topics: 
+   Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the script, builds every frame in code, designs the sound and hands you an MP4.
+17. [Immortal-Protocols/lastbook](https://github.com/Immortal-Protocols/lastbook) — 3156★ | Python | created 2026-11-12T23:49:03Z | last push 2026-12-01T01:15:11Z | topics: 
+   Offline knowledge AI, maps and videos for survival and rebuilding
+18. [iamajmeena/neonclipping](https://github.com/iamajmeena/neonclipping) — 3150★ | Python | created 2026-11-19T10:00:43Z | last push 2026-11-24T13:27:46Z | topics: ai-video-clipper, clipping, faster-whisper, ffmpeg, gameplay-clipper
+   Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).
+19. [govijr/terminal-mac](https://github.com/govijr/terminal-mac) — 3012★ | Swift | created 2026-11-03T03:22:56Z | last push 2026-11-27T07:40:08Z | topics: cli, gui, macos, shell, swift
+   Entire MacOS running in your terminal.
+20. [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) — 3004★ | Python | created 2026-11-16T18:40:04Z | last push 2026-11-28T14:44:33Z | topics: agent-skill, benchmarking, claude-code, inference, llm
+   Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization
+21. [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) — 2949★ | Python | created 2026-11-16T19:11:44Z | last push 2026-11-29T06:04:44Z | topics: accessibility-testing, ai-agents, ai-testing, android, android-emulator
+   20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs
+22. [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) — 2939★ | TypeScript | created 2026-11-19T04:58:46Z | last push 2026-11-30T15:43:28Z | topics: ai-agent, ai-coding, antigravity, antigravity-cli, antigravity-ide
+   Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.
+23. [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm) — 2924★ | Python | created 2026-11-13T12:45:59Z | last push 2026-11-30T13:38:27Z | topics: ai, avx512, cpu-inference, edge-ai, gguf
+   Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.
+24. [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) — 2921★ | JavaScript | created 2026-11-23T11:06:07Z | last push 2026-11-30T22:24:58Z | topics: agent-skills, ai-agents, claude-code, codex, cursor
+   100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code
+25. [DIYgod/pinky](https://github.com/DIYgod/pinky) — 2918★ | Go | created 2026-11-06T16:53:14Z | last push 2026-11-30T07:36:05Z | topics: ai-agent, android, claude-code, ios, iphone
+   Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone.
